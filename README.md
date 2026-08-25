@@ -35,7 +35,7 @@
 
 ## 🌐 Contato
 
-[![Gmail](https://img.shields.io/badge/Gmail-Italo_Souasa-FF4C4C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sousaitalodev@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Italo_Sousa-FF4C4C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sousaitalodev@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Italo_Sousa-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/italofsousa)
 [![Instagram](https://img.shields.io/badge/Instagram-@iitalotws-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/iitalotws)
 
