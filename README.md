@@ -25,14 +25,6 @@
 
 <br>
 
-
-## 📈 Atividade de desenvolvimento
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ItaloFSousa&bg_color=000000&color=FFFFFF&line=D00405&point=FFFFFF&area_color=D00405&area=true&hide_border=true"/>
-</p>
-
-<br>
-
 ## 🌐 Contato
 
 [![Gmail](https://img.shields.io/badge/Gmail-Italo_Sousa-FF4C4C?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sousaitalodev@gmail.com)
