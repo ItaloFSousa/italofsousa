@@ -10,7 +10,7 @@
 <br>
 
 ## ⚙️ Ferramentas
-  <img src="https://skillicons.dev/icons?i=supabase,netlify,owasp,lighthouse,gitleaks,wave,ssl,github,windows" /><br>
+  <img src="https://skillicons.dev/icons?i=supabase,netlify,github,windows" /><br>
 
 <br>
 
