@@ -1,14 +1,8 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:D00405,100:1A1A1A&text=Italo%20Sousa&desc=Backend%20Developer%20|%20Future%20AppSec&fontColor=FFFFFF&descColor=FFFFFF&fontAlign=50&animation=fadeIn&fontSize=50&fontAlignY=35&descAlignY=52"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?color=D00405&size=22&center=true&vCenter=true&width=600&lines=Backend+Developer;Node.js+%7C+NestJS+%7C+TypeScript;Future+AppSec"/>
-</p>
-
----
-
 ## 🎯 Sobre mim
 <p>
-  Desenvolvo aplicações backend e APIs REST utilizando NestJS. Tenho interesse em arquitetura de sistemas, performance e código limpo.<br>
+  Experiência em aplicações backend e APIs REST utilizando NestJS. Tenho interesse em arquitetura de sistemas, performance e código limpo.<br>
   Busco evoluir constantemente na área de desenvolvimento de software, criando projetos e aprimorando minhas habilidades. Além disso, tenho interesse em estudar Application Security, explorando práticas de desenvolvimento seguro e segurança ofensiva.
 </p>
 
