@@ -9,13 +9,8 @@
 
 <br>
 
-## 💻 Skills
-
-### 🧠 Tecnologias
-<img src="https://skillicons.dev/icons?i=js,ts,nodejs,nestjs,prisma,mysql" /><br>
-
-### ⚙️ Ferramentas
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,postman" /><br>
+## ⚙️ Ferramentas
+  <img src="https://skillicons.dev/icons?i=lovable,github,windows" /><br>
 
 <br>
 
